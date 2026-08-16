@@ -1,0 +1,256 @@
+your-project/
+│
+├── public/
+│   ├── images/
+│   ├── icons/
+│   └── favicon.ico
+│
+├── src/
+│   │
+│   ├── app/
+│   │   ├── App.jsx
+│   │   ├── routes.jsx
+│   │   ├── providers.jsx
+│   │   └── config.js
+│   │
+│   ├── assets/
+│   │   ├── images/
+│   │   ├── icons/
+│   │   └── logos/
+│   │
+│   ├── components/
+│   │   ├── ui/
+│   │   │   ├── Button/
+│   │   │   │   └── Button.jsx
+│   │   │   ├── Card/
+│   │   │   │   └── Card.jsx
+│   │   │   ├── Badge/
+│   │   │   │   └── Badge.jsx
+│   │   │   ├── Modal/
+│   │   │   │   └── Modal.jsx
+│   │   │   ├── Input/
+│   │   │   │   └── Input.jsx
+│   │   │   ├── Textarea/
+│   │   │   │   └── Textarea.jsx
+│   │   │   ├── Dropdown/
+│   │   │   │   └── Dropdown.jsx
+│   │   │   ├── Tabs/
+│   │   │   │   └── Tabs.jsx
+│   │   │   ├── Slider/
+│   │   │   │   └── Slider.jsx
+│   │   │   ├── ProgressBar/
+│   │   │   │   └── ProgressBar.jsx
+│   │   │   ├── Skeleton/
+│   │   │   │   └── Skeleton.jsx
+│   │   │   └── Tooltip/
+│   │   │       └── Tooltip.jsx
+│   │   │
+│   │   └── common/
+│   │       ├── Navbar/
+│   │       ├── SearchBar/
+│   │       ├── Avatar/
+│   │       ├── AudioPlayer/
+│   │       ├── VideoPlayer/
+│   │       └── EmptyState/
+│   │
+│   ├── features/
+│   │   │
+│   │   ├── home/
+│   │   │   ├── components/
+│   │   │   │   ├── Hero.jsx
+│   │   │   │   ├── PromptInput.jsx
+│   │   │   │   ├── FeaturedCreations.jsx
+│   │   │   │   ├── FeaturesSection.jsx
+│   │   │   │   ├── HowItWorks.jsx
+│   │   │   │   ├── Showcase.jsx
+│   │   │   │   ├── Testimonials.jsx
+│   │   │   │   └── PricingPreview.jsx
+│   │   │   └── data/
+│   │   │       └── homeData.js
+│   │   │
+│   │   ├── generation/
+│   │   │   ├── components/
+│   │   │   │   ├── GenerationPanel.jsx
+│   │   │   │   ├── PromptBox.jsx
+│   │   │   │   ├── GenerationSettings.jsx
+│   │   │   │   ├── ModelSelector.jsx
+│   │   │   │   ├── AspectRatioSelector.jsx
+│   │   │   │   ├── GenerationProgress.jsx
+│   │   │   │   └── GenerationResult.jsx
+│   │   │   ├── hooks/
+│   │   │   │   └── useGeneration.js
+│   │   │   ├── services/
+│   │   │   │   └── generationApi.js
+│   │   │   └── data/
+│   │   │       └── generationOptions.js
+│   │   │
+│   │   ├── music/
+│   │   │   ├── components/
+│   │   │   │   ├── MusicGenerator.jsx
+│   │   │   │   ├── MusicPrompt.jsx
+│   │   │   │   ├── MusicSettings.jsx
+│   │   │   │   ├── TrackCard.jsx
+│   │   │   │   ├── TrackList.jsx
+│   │   │   │   └── MusicPlayer.jsx
+│   │   │   ├── hooks/
+│   │   │   │   └── useMusicGeneration.js
+│   │   │   ├── services/
+│   │   │   │   └── musicApi.js
+│   │   │   └── data/
+│   │   │       └── musicOptions.js
+│   │   │
+│   │   ├── video/
+│   │   │   ├── components/
+│   │   │   │   ├── VideoGenerator.jsx
+│   │   │   │   ├── VideoPrompt.jsx
+│   │   │   │   ├── ImageUpload.jsx
+│   │   │   │   ├── VideoSettings.jsx
+│   │   │   │   ├── VideoCard.jsx
+│   │   │   │   └── VideoPlayer.jsx
+│   │   │   ├── hooks/
+│   │   │   │   └── useVideoGeneration.js
+│   │   │   ├── services/
+│   │   │   │   └── videoApi.js
+│   │   │   └── data/
+│   │   │       └── videoOptions.js
+│   │   │
+│   │   ├── explore/
+│   │   │   ├── components/
+│   │   │   │   ├── ExploreGrid.jsx
+│   │   │   │   ├── ExploreCard.jsx
+│   │   │   │   ├── ExploreFilters.jsx
+│   │   │   │   ├── CategoryTabs.jsx
+│   │   │   │   └── SearchCreations.jsx
+│   │   │   ├── hooks/
+│   │   │   │   └── useExplore.js
+│   │   │   ├── services/
+│   │   │   │   └── exploreApi.js
+│   │   │   └── data/
+│   │   │       └── categories.js
+│   │   │
+│   │   ├── library/
+│   │   │   ├── components/
+│   │   │   │   ├── LibraryGrid.jsx
+│   │   │   ├── CreationCard.jsx
+│   │   │   ├── LibraryFilters.jsx
+│   │   │   ├── CollectionCard.jsx
+│   │   │   └── RecentCreations.jsx
+│   │   │   ├── hooks/
+│   │   │   │   └── useLibrary.js
+│   │   │   ├── services/
+│   │   │   │   └── libraryApi.js
+│   │   │   └── data/
+│   │   │
+│   │   ├── auth/
+│   │   │   ├── components/
+│   │   │   │   ├── LoginForm.jsx
+│   │   │   │   ├── SignupForm.jsx
+│   │   │   │   ├── ForgotPasswordForm.jsx
+│   │   │   │   └── SocialLogin.jsx
+│   │   │   ├── hooks/
+│   │   │   │   └── useAuth.js
+│   │   │   └── services/
+│   │   │       └── authApi.js
+│   │   │
+│   │   ├── profile/
+│   │   │   ├── components/
+│   │   │   │   ├── ProfileHeader.jsx
+│   │   │   │   ├── ProfileStats.jsx
+│   │   │   │   ├── MyCreations.jsx
+│   │   │   │   ├── AccountSettings.jsx
+│   │   │   │   └── SubscriptionCard.jsx
+│   │   │   ├── hooks/
+│   │   │   │   └── useProfile.js
+│   │   │   ├── services/
+│   │   │   │   └── profileApi.js
+│   │   │   └── data/
+│   │   │
+│   │   └── billing/
+│   │       ├── components/
+│   │       │   ├── PricingCards.jsx
+│   │       │   ├── CurrentPlan.jsx
+│   │       │   ├── CreditBalance.jsx
+│   │       │   └── PaymentHistory.jsx
+│   │       ├── hooks/
+│   │       └── services/
+│   │           └── billingApi.js
+│   │
+│   ├── pages/
+│   │   ├── Home/
+│   │   │   └── Home.jsx
+│   │   ├── Generate/
+│   │   │   └── Generate.jsx
+│   │   ├── Music/
+│   │   │   └── Music.jsx
+│   │   ├── Video/
+│   │   │   └── Video.jsx
+│   │   ├── Explore/
+│   │   │   └── Explore.jsx
+│   │   ├── Library/
+│   │   │   └── Library.jsx
+│   │   ├── Profile/
+│   │   │   └── Profile.jsx
+│   │   ├── Pricing/
+│   │   │   └── Pricing.jsx
+│   │   ├── Login/
+│   │   │   └── Login.jsx
+│   │   ├── Signup/
+│   │   │   └── Signup.jsx
+│   │   └── NotFound/
+│   │       └── NotFound.jsx
+│   │
+│   ├── layouts/
+│   │   ├── MainLayout.jsx
+│   │   ├── DashboardLayout.jsx
+│   │   ├── AuthLayout.jsx
+│   │   ├── Sidebar.jsx
+│   │   ├── Header.jsx
+│   │   └── Footer.jsx
+│   │
+│   ├── services/
+│   │   ├── api/
+│   │   │   ├── client.js
+│   │   │   └── userApi.js
+│   │   │
+│   │   └── storage/
+│   │       └── storage.js
+│   │
+│   ├── hooks/
+│   │   ├── useDebounce.js
+│   │   ├── usePagination.js
+│   │   ├── useModal.js
+│   │   └── useLocalStorage.js
+│   │
+│   ├── store/
+│   │   ├── authStore.js
+│   │   ├── generationStore.js
+│   │   ├── playerStore.js
+│   │   └── appStore.js
+│   │
+│   ├── lib/
+│   │   ├── constants.js
+│   │   ├── formatters.js
+│   │   ├── validators.js
+│   │   └── helpers.js
+│   │
+│   ├── types/
+│   │   ├── user.js
+│   │   ├── generation.js
+│   │   ├── music.js
+│   │   ├── video.js
+│   │   └── subscription.js
+│   │
+│   ├── styles/
+│   │   ├── index.css
+│   │   ├── variables.css
+│   │   └── animations.css
+│   │
+│   └── main.jsx
+│
+├── .env
+├── .env.example
+├── .gitignore
+├── package.json
+├── README.md
+├── tailwind.config.js
+└── vite.config.js
