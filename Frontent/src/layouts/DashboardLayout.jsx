@@ -1,9 +1,12 @@
 import React from 'react'
+import Navbar from '../components/common/NavBar/NavBar'
 
-const DashboardLayout = () => {
+const DashboardLayout = ({children}) => {
   return (
     <div>
-      
+      <Navbar />
+      {children}
+      <Footer />
     </div>
   )
 }
